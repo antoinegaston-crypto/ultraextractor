@@ -1,4 +1,4 @@
-# ultraextractor
+# Ultra Extractor
 
 Politique de confidentialité
 
